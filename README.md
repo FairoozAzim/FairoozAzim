@@ -6,8 +6,9 @@ Erasmus Mundus M.Sc. in Language & Communication Technologies · based in Ottawa
 ## 📄 Research
 
 - **<Paper title>** — <Fairooz Azim, co-authors>. *ACM SIGIR 2026* (first author).
-  Evaluating vision-language models on visual grounding for blind and low-vision users (VizWiz-VQA-Grounding; Gemma 3, Qwen2.5-VL).
-  [Paper](<link>)
+ Evaluating Visual Language Models on Visual Grounding for Visually Impaired People
+(VizWiz-VQA-Grounding; Gemma 3, Qwen2.5-VL).
+  [Paper](https://arxiv.org/abs/2610.33078)
 
 ## 🛠️ Featured projects
 
